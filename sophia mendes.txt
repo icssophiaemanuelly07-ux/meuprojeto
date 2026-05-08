@@ -1,0 +1,8 @@
+icssophiaemanuelly07- ux
+icssophiaemanuelly07-ux
+icssophiaemanuelly07@gmail.com
+
+git config --global user.name "icssophiaemanuelly07- ux"
+
+git config --global user.email "icssophiaemanuelly07@gmail.com
+"
