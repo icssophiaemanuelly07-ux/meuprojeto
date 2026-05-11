@@ -6,3 +6,6 @@ git config --global user.name "icssophiaemanuelly07- ux"
 
 git config --global user.email "icssophiaemanuelly07@gmail.com
 "
+
+
+git remote add origin https://github.com/icssophiaemanuelly07-ux/meuprojeto.gitgit 
