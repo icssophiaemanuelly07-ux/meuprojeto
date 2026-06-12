@@ -8,4 +8,4 @@ git config --global user.email "icssophiaemanuelly07@gmail.com
 "
 
 
-git remote add origin https://github.com/icssophiaemanuelly07-ux/meuprojeto.gitgit 
+gin https://githgit remote add oriub.com/icssophiaemanuelly07-ux/meuprojeto.git
